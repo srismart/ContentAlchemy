@@ -178,9 +178,9 @@ pytest tests/integration/ -v -m integration
 
 ---
 
-## Multi-Agent AI Project
+## Capstone Project — Interview Kickstart
 
-A multi-agent content automation system built with LangGraph and Claude.
+Built for the *Applied Agentic AI for SWEs* course capstone project.
 
 - Multi-agent orchestration with LangGraph
 - 6 specialized agents with distinct capabilities
